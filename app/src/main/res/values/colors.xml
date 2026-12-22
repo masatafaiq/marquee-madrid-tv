@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gold_accent">#F5C542</color>
+    <color name="royal_blue">#00529F</color>
+    <color name="glass_bg">#A6121722</color>
+    <color name="glass_pill">#991B202C</color>
+    <color name="glass_border">#4DFFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_muted">#94A3B8</color>
+</resources>

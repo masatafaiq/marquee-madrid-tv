@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Marquee Madrid TV</string>
+    <string name="matches_title">مباريات ريال مدريد القادمة</string>
+    <string name="loading_matches">جاري جلب جدول المباريات...</string>
+    <string name="no_matches">لا توجد مباريات قادمة حالياً</string>
+    <string name="error_matches">تعذر الاتصال بالإنترنت — اضغط للتحديث</string>
+    <string name="all_apps">كل التطبيقات</string>
+    <string name="refresh">تحديث</string>
+    <string name="baghdad">بغداد</string>
+</resources>
